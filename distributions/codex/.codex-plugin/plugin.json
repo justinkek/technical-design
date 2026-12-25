@@ -1,0 +1,10 @@
+{
+	"name": "technical-design",
+	"version": "0.1.0",
+	"description": "One format for a technical design, and a guard that keeps the steps of building it out of it.",
+	"hooks": "./hooks/hooks.json",
+	"interface": {
+		"displayName": null,
+		"shortDescription": "One format for a technical design, and a guard that keeps the steps of building it out of it."
+	}
+}
