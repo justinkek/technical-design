@@ -34,7 +34,7 @@ check_line() {
 # The first argument is 1 where the whole file is a technical design. Elsewhere
 # only the lines under the page's own headings are read.
 check_page() {
-  local whole_page="$1" mine="$1" fenced=0 line trimmed
+  local whole_page="$1" mine="$1" design="$1" fenced=0 line trimmed
   while IFS= read -r line; do
     trimmed="${line#"${line%%[![:space:]]*}"}"
     case "$trimmed" in
@@ -53,7 +53,10 @@ check_page() {
     esac
     [ "$fenced" -eq 1 ] && continue
     case "$line" in
-    "## Technical Design" | "## Question Log" | "## Outcome") mine=1 ;;
+    "## Technical Design") mine=1 design=1 ;;
+    "## Question Log") mine=1 ;;
+    # Other pages have an Outcome too, so it counts only after the design itself.
+    "## Outcome") mine="$design" ;;
     "## "*) mine="$whole_page" ;;
     esac
     [ "$mine" -eq 1 ] && check_line "$line"
