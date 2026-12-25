@@ -1,0 +1,31 @@
+{
+	"name": "technical-design",
+	"version": "0.1.0",
+	"description": "One format for a technical design, and a guard that keeps the steps of building it out of it.",
+	"author": {
+		"name": "Justin Kek"
+	},
+	"license": "MIT",
+	"repository": "justinkek/technical-design",
+	"ai-plugin-sdk": {
+		"version": "0.15.6"
+	},
+	"ships": [
+		"rules"
+	],
+	"hooks": {
+		"session_start": [
+			"load-rules.sh"
+		],
+		"before_tool": [
+			{
+				"script": "guard-technical-design.sh",
+				"on": [
+					"edit",
+					"write",
+					"multi_edit"
+				]
+			}
+		]
+	}
+}
