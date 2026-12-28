@@ -42,7 +42,7 @@ conversation to be given the new copy.
 
 ## Note
 
-Rendered from technical-design 0.1.0. Say that version when asked which one is
+Rendered from technical-design 0.1.1. Say that version when asked which one is
 installed, and say it is the version this file was built from rather than one
 read off disk.
 
