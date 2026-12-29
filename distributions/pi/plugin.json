@@ -1,6 +1,6 @@
 {
 	"name": "technical-design",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "One format for a technical design, and a guard that keeps the steps of building it out of it.",
 	"author": {
 		"name": "Justin Kek"
@@ -8,7 +8,7 @@
 	"license": "MIT",
 	"repository": "justinkek/technical-design",
 	"ai-plugin-sdk": {
-		"version": "0.15.6"
+		"version": "0.15.8"
 	},
 	"ships": [
 		"rules"
