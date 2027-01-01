@@ -63,14 +63,14 @@ Every blocker is either **Removed** or **Open**. Investigate before leaving one 
 ### Complexity Estimate
 
 ```text
-| User story | What needs to happen | Points |
-| ---------- | -------------------- | ------ |
-| US1        | ...                  | 5      |
-
-**Total: 5 points**
+| Story                    | What it delivers | Points |
+| ------------------------ | ---------------- | ------ |
+| US2 Each step is written | ...              | 2      |
+|                          | ...              | 3      |
+|                          | Total            | 5      |
 ```
 
-One row for each user story of the functional design, or for each path on its flow diagram when it has no stories. `What needs to happen` states the outcome the story waits on, never how it is built. Points measure how complex a story is, never how long it takes, on the scale 1, 2, 3, 5, 8, 13, 21. A story already delivered reads `done` with 0 points.
+One row for each piece of work, under its story: the user story of the functional design it serves, or the path on its flow diagram when it has no stories. The story is its number and a few words, never its whole sentence, and is named on its first row. Work serving several stories stands under `Several stories`. `What it delivers` states the outcome, never how it is built. A page whose pieces of work are tracked elsewhere adds a column naming each one after `Story`, and this stays the one table that lists them. Points measure how complex a story is, never how long it takes, on the scale 1, 2, 3, 5, 8, 13, 21. A story already delivered reads `done` with 0 points.
 
 ## Question Log
 
@@ -107,4 +107,4 @@ The figure measures a target the functional design states, or its goal when ther
 
 ## After writing
 
-Every part is there, every blocker is Removed or Open, every user story has its row, every question has its row, and nothing on the page says how to build it.
+Every part is there, every blocker is Removed or Open, every user story has a row, every question has its row, and nothing on the page says how to build it.
