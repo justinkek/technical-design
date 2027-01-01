@@ -42,6 +42,14 @@ printf '%s' "$printed" | grep --quiet --fixed-strings '{technical-page}'
 [ "$?" = "1" ]
 assert "the placeholder is filled in" "$?" "the placeholder reached the session unfilled"
 
+printf "\nTest group: one table holds the stories and the work\n"
+
+grep --quiet --extended-regexp '^\| Story +\| What it delivers +\| Points +\|' "$RULES/technical-page.md"
+assert "the estimate's table names the story, what it delivers and the points" "$?" "no such header"
+
+grep --quiet --fixed-strings "One row for each piece of work, under its story" "$RULES/technical-page.md"
+assert "one row for each piece of work" "$?" "no rule for a row each"
+
 printf "\nTest group: no rules file, no output\n"
 
 mkdir -p "$TMPDIR/hooks"
